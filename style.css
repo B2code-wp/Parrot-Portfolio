@@ -1,0 +1,204 @@
+/* General Reset and Body Styles */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(to bottom, #8fbc8f, #4682b4); /* Updated gradient */
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden; /* Prevent scrollbars if content exceeds viewport */
+}
+
+
+
+/* Main container */
+.container {
+    display: flex;
+    width: 98%;
+    max-width: 1200px; /* Limit maximum width */
+    height: 99vh;
+    background: linear-gradient(to bottom, #81d881, #2c5f88);
+    box-shadow: 0 18px 20px rgba(0, 0, 100, 6.3); /* More pronounced shadow */
+    border-radius: 15px;
+    overflow: hidden;
+    background-color: #fff; /* Add a background to the container */
+}
+
+/* Login Section */
+.login-section {
+    flex: 1; /* Takes up available space */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 10px; 
+    background-color: rgb(103, 136, 179); /* Slight transparency */
+}
+
+.logo-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-shadow: 0 0 10px rgba(197, 174, 174, 0.5);
+    margin-bottom: 6px;
+    box-shadow: green;
+    
+}
+
+.logo-text {
+    font-size: 2.5em;
+    font-weight: bold;
+    font-style: inherit;
+    color: #388e3c; /* Forest green */
+    text-shadow:4 5px#3f0a9404;
+    margin-top: px;
+}
+
+.subtitle {
+    font-size: 1.4em;
+    color: #00796b; /* Teal */
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.form-container {
+    width: 80%;
+    max-width: 350px;
+}
+
+.input-group {
+    margin-bottom: 20px;
+}
+
+.form-container input[type="text"] {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid green;
+    border-radius: 8px;
+    font-size: 16px;
+    box-sizing: border-box; /* Important for padding to not affect width */
+    transition: border-color 0.3s ease;
+}
+.form-container input[type="email"] {
+    width: 100%;
+    padding: 12px;
+    border: px solid #0f0be6;
+    border-radius: 8px;
+    font-size: 16px;
+    box-sizing: border-box; /* Important for padding to not affect width */
+    transition: border-color 0.3s ease;
+}
+
+.form-container input[type="text"]:focus,
+.form-container input[type="email"]:focus {
+    border-color: #4caf50; /* Green focus color */
+    outline: none;
+    box-shadow: 0 110 5px rgba(76, 175, 90, 0.5);
+}
+
+.button-group {
+    display: flex;
+    justify-content: center;
+}
+
+.login-button {
+    background-color: #4caf50; /* Green button */
+    color: white;
+    padding: 14px 25px;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.login-button:hover {
+    background-color: #388e3c; /* Darker green on hover */
+    transform: scale(1.05); /* Slight scale up on hover */
+}
+
+/* Image Section */
+.image-container {
+    
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative; /* For overlay positioning */
+}
+
+.parrot {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Ensure the image covers the area without distortion */
+    box-shadow: 0 6px 15px rgba(0, 12, 2, 16);
+    transition: transform 0.3s ease-in-out;
+}
+
+.parrot:hover {
+    transform: scale(1.02);
+}
+.parrot {
+    display: block;
+    margin: 10px auto;
+}
+
+.link-section {
+    text-align: center;
+    margin: 20px 0;
+
+}
+
+.link-section ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    display: inline-flex;
+    gap: 90px;
+}
+
+.link-section ul li {
+    display: inline;
+}
+
+.link-section ul li a {
+    text-decoration: none;
+    color:  #f0c507;
+    font-size: 30px;
+    font-weight: bold;
+    padding: 10px 15px;
+    border-radius: 5px;
+    transition: color 0.4s, background-color 0.5s;
+}
+
+.link-section ul li a:hover {
+    color: rgb(0, 80, 252);
+    background-color: rgba(245, 245, 245, 0.452);
+}
+
+.overlay {
+    position: absolute;
+    top: 11;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.1); /* Subtle dark overlay */
+    border-radius: 15px;
+}
+
+/* Responsive Design (Optional - for smaller screens) */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+        width: 95%;
+        height: auto;
+    }
+    .login-section {
+        padding: 30px;
+    }
+    .image-container {
+        height: 40vh; /* Adjust image height on smaller screens */
+    }
+}

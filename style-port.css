@@ -1,0 +1,57 @@
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to bottom, #0277bd, #fbc02d, green, rgb(145, 123, 84),#14c5c5, #388e3c);
+    margin: 0;
+    padding: 0;
+}
+
+/* Navbar area */
+.link-section {
+    background-color: #2c3e50; /* Dark background */
+    padding: 10px 0;
+    text-align: center;
+}
+.link-section ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+.link-section li {
+    display: inline;
+    margin: 0 15px;
+}
+.link-section a {
+    color: #ecf0f1; /* Light text color */
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+}
+.link-section a:hover {
+    color: #3498db; /* Hover effect color */
+}
+
+.parrot-section {
+    margin: 20px auto;
+    padding: 10px;
+    background-color: rgba(255, 255, 255, 0.8); 
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(100, 47, 47, 0.1);
+    width: 800px;
+    text-align: center;
+}
+
+.parrot-image {
+    border-radius: 20px;
+}
+
+h2 {
+    color: #2c3e50;
+    margin-bottom: 10px;
+}
+
+/* Adjust font sizes for each parrot heading */
+.blue-macaw h2 { font-size: 2.5em; }
+.cockatiel h2 { font-size: 2.3em; }
+.african-grey h2 { font-size: 2.1em; }
+.amazon-parrot h2 { font-size: 1.9em; }
+
